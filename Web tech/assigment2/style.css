@@ -1,0 +1,30 @@
+body{
+    background: gray;
+}
+.hea{
+    font-size: 50px;
+    color: red;
+    margin-bottom: 5px;
+
+
+}
+.pera{
+    font-size: 25px;
+    color: black;
+
+}
+.sp{
+    color: highlight;
+    font-weight: bold;
+    text-decoration: underline;
+
+}
+.s2{
+    font-style: italic;
+}
+.d1{
+ background: yellow;
+}
+.d2{
+    background: cyan;
+}

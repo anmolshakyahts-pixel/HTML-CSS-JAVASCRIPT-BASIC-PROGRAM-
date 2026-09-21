@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Display Full Name</title>
+</head>
+<body>
+
+<!-- Input fields for First Name and Last Name -->
+<label for="firstName">First Name:</label>
+<input type="text" id="firstName" placeholder="Enter first name">
+<br><br>
+
+<label for="lastName">Last Name:</label>
+<input type="text" id="lastName" placeholder="Enter last name">
+<br><br>
+
+<!-- Button to trigger the JavaScript function -->
+<button onclick="printFullName()">Submit</button>
+
+<!-- Paragraph where the full name will be output -->
+<p id="one"></p>
+
+<script>
+    function printFullName() {
+        // Get the input element values
+        const fname = document.getElementById("firstName").value;
+        const lname = document.getElementById("lastName").value;
+
+        // Print the concatenated name inside the paragraph with id="one"
+        document.getElementById("one").innerText = fname + " " + lname;
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Solutions using innerHTML</title>
+</head>
+<body>
+
+<h3>Question 7</h3>
+<p id="q7"></p>
+
+<h3>Question 8</h3>
+<p id="q8a"></p>
+<p id="q8b"></p>
+<p id="q8c"></p>
+
+<h3>Question 9</h3>
+<p id="q9"></p>
+
+<script>
+    const colors = ["green", "blue", "orange", "red"];
+    document.getElementById("q7").innerHTML = "Fourth element: " + colors[3];
+
+
+    const userString = prompt("Enter a string:") || "";
+
+    document.getElementById("q8a").innerHTML = "a) Length of string: " + userString.length;
+    document.getElementById("q8b").innerHTML = "b) Lowercase string: " + userString.toLowerCase();
+    document.getElementById("q8c").innerHTML = "c) First four characters: " + userString.substring(0, 4);
+
+    const formattedDate = today.getDate() + "/" + (today.getMonth() + 1) + "/" + today.getFullYear();
+
+    document.getElementById("q9").innerHTML = "Current date: " + formattedDate;
+</script>
+
+</body>
+</html>

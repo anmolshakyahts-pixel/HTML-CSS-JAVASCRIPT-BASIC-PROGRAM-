@@ -1,0 +1,36 @@
+form{
+    align-content: center;
+    background-color: lightgray;
+    box-sizing: content-box;
+    font-family: Arial,sans-serif;
+    border-radius: 10px;
+    padding: 20px;
+
+
+}
+
+input{
+    margin-block: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    padding-left: 20px;
+}
+select{
+
+    width: 100%;
+    padding: 10px ;
+    margin-block: 10px;
+    border-radius: 4px;
+    cursor:pointer;
+    padding-left: 20px;
+}
+button {
+    background-color: forestgreen;
+    text-align: center;
+    margin-block: 10px;
+    width: 100%;
+    color: white;
+    padding: 10px;
+    cursor:pointer;
+}

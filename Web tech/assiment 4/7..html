@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check Fifty</title>
+    <script>
+        function checkFifty(a, b) {
+            return (a === 50 || b === 50 || (a + b === 50));
+        }
+
+        function testNumbers() {
+            var num1 = Number(document.getElementById("num1").value);
+            var num2 = Number(document.getElementById("num2").value);
+            var result = checkFifty(num1, num2);
+
+            alert("Result: " + result);
+        }
+    </script>
+</head>
+<body>
+
+<h3>Check if a number is 50 or sum is 50</h3>
+<input type="number" id="num1" placeholder="Enter first number">
+<input type="number" id="num2" placeholder="Enter second number">
+<button onclick="testNumbers()">Check</button>
+
+</body>
+</html>

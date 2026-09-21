@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Greeting Program</title>
+    <script>
+        function greetUser() {
+            // Prompt the user to enter their name
+            var name = prompt("Please enter your name:");
+
+            // Check if the user entered a name and didn't leave it blank
+            if (name !== null && name.trim() !== "") {
+                alert("Hello, " + name + "! Welcome.");
+            } else {
+                alert("Hello, Guest! Welcome.");
+            }
+        }
+    </script>
+</head>
+<body onload="greetUser()">
+
+<h2>JavaScript Greeting Program</h2>
+
+</body>
+</html>

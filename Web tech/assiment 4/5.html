@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check NaN Example</title>
+    <script>
+        function checkNaN() {
+            var inputVal = prompt("Please enter a number:");
+
+            // Number() converts the string input to a number type
+            // isNaN() returns true if the value is Not-a-Number
+            if (isNaN(Number(inputVal)) || inputVal.trim() === "") {
+                alert("The entered value is NaN (Not a Number).");
+            } else {
+                alert("The entered value is a valid Number: " + inputVal);
+            }
+        }
+    </script>
+</head>
+<body onload="checkNaN()">
+</body>
+</html>

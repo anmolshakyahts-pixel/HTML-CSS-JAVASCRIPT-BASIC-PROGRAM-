@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Colored Table Header</title>
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+    }
+
+    th {
+      background-color: #FFFF00;
+      color: #000000;
+      text-align: left;
+      padding: 12px;
+    }
+
+    td {
+      padding: 12px;
+      text-align: left;
+    }
+
+    tr:nth-child(even) {
+      background-color: #808080;
+      color: #ffffff;
+    }
+
+    tr:nth-child(odd) {
+      background-color: #ffffff;
+      color: #000000;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Colored Table Header</h2>
+
+<table>
+  <thead>
+  <tr>
+    <th>Firstname</th>
+    <th>Lastname</th>
+    <th>Salary</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td>Mohan</td>
+    <td>Sharma</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td>Leena</td>
+    <td>Goyal</td>
+    <td>150</td>
+  </tr>
+  <tr>
+    <td>Joe</td>
+    <td>Singh</td>
+    <td>300</td>
+  </tr>
+  <tr>
+    <td>Chetna</td>
+    <td>Sharma</td>
+    <td>250</td>
+  </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
