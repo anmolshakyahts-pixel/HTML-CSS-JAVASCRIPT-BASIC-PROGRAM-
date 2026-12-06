@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CDAC</title>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+<h1>Student Registration</h1>
+<form>
+    <div>
+    <label>Student Name</label>
+    <input type="text" id="StudentName" placeholder="Enter the Name">
+</div>
+    <div>
+        <label>Email</label>
+        <input type="text" id="Email" placeholder="Email" >
+    </div>
+    <div>
+        <label>Mobile Number</label>
+        <input type="number" id="Mobile" placeholder="Enter Mobile Number" >
+    </div>
+    <div>
+        <label>Date of Birth</label>
+        <input type="date" id="date" >
+    </div>
+    <div>
+        <label>Gender</label>
+        <select id="gender" >
+            <option value="">Male</option>
+            <option value="">Female</option>
+        </select>
+    </div>
+   <div>
+       <label>Course selection</label>
+       <select id="Course selection" >
+           <option value="">BCA</option>
+           <option value="">B.Tech</option>
+       </select>
+   </div>
+    <div>
+        <label>Address</label><br><br>
+        <textarea id="address" name="address" rows="4" ></textarea>
+    </div>
+    <div>
+        <label>Password</label>
+        <input type="password" id="password" name="password" >
+    </div>
+    <div>
+        <label>Confirm Password </label>
+        <input type="password" id="confirm-password" name="confirm_password"  pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[\W_]).{8,}">
+    </div>
+    <div>
+        <button>Submit</button>
+    <button>Reset </button>
+    </div>
+
+</form>
+
+
+</body>
+</html>
